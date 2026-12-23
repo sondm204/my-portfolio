@@ -6,6 +6,7 @@
   "homepage": "https://sondm204.github.io/my-portfolio",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node scripts/check-cv.mjs",
     "build": "tsc && vite build",
     "preview": "vite preview",
     "deploy": "gh-pages -d dist"
@@ -20,6 +21,8 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.17",
+    "@tsparticles/engine": "^4.6.0",
+    "@tsparticles/slim": "^4.6.0",
     "lucide-react": "^0.554.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
