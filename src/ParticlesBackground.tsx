@@ -21,8 +21,8 @@ const options: ISourceOptions = {
       enable: true,
       color: '#b9dba2',
       distance: 170,
-      opacity: 0.5,
-      width: 1.4,
+      opacity: 0.25,
+      width: 0.8,
     },
     move: {
       enable: true,
@@ -30,8 +30,8 @@ const options: ISourceOptions = {
       direction: 'none',
       outModes: { default: 'out' },
     },
-    opacity: { value: { min: 0.75, max: 1 } },
-    size: { value: { min: 3, max: 5.5 } },
+    opacity: { value: { min: 0.4, max: 0.7 } },
+    size: { value: { min: 1.5, max: 3.2 } },
   },
   interactivity: {
     detectsOn: 'window',
@@ -39,7 +39,7 @@ const options: ISourceOptions = {
       onHover: { enable: true, mode: 'grab' },
       onClick: { enable: false },
     },
-    modes: { grab: { distance: 170, links: { opacity: 0.75 } } },
+    modes: { grab: { distance: 170, links: { opacity: 0.4 } } },
   },
 };
 
