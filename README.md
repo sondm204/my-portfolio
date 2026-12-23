@@ -23,7 +23,7 @@ npm run preview
 - `src/ParticlesBackground.tsx`: lazy-loaded tsParticles engine and slim bundle. Particle counts are lower on mobile; rendering pauses when the tab is inactive. A visible control pauses background motion, and system reduced-motion preferences disable it.
 - `src/style.css`: semantic color tokens, typography, breakpoints, and animations.
 - `DuongMinhSon_SoftwareEngineer_CV.pdf` in the project root: the source for the Download CV button. Replace this file with the latest exported PDF, then build and deploy. Vite gives the PDF a new content-based filename when it changes, so browsers retrieve the new version. The downloaded filename stays `DuongMinhSon_SoftwareEngineer_CV.pdf`. The copy in `public/` is no longer used by this button.
-- `scripts/check-cv.mjs`: checks the PDF header/end marker and detects binary data damaged by text encoding before building. Export PDFs from the original document; do not edit their binary contents in a text editor. These checks are not a full PDF parser.
+- `scripts/check-cv.mjs`: checks the PDF header/end marker and detects binary data damaged by text encoding before building. Problems produce a warning and do not block the website build; the PDF still needs to be replaced for downloading to work. Export PDFs from the original document; do not edit their binary contents in a text editor. These checks are not a full PDF parser.
 
 Experience, education, technical skills, and community information follow the supplied December 2026 CV. Personal and team projects and their demo/source links are retained from the previous portfolio.
 

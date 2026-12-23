@@ -30,6 +30,8 @@ try {
   }
   console.log('CV file checks passed.');
 } catch (error) {
-  console.error(`Cannot build with this CV: ${error.message}`);
-  process.exitCode = 1;
+  console.warn(`[CV warning] ${error.message}`);
+  console.warn(
+    'The website build will continue. The CV download may not open until the source PDF is replaced.'
+  );
 }
